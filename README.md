@@ -29,13 +29,28 @@ into revenue, mileage, referral, and outreach intelligence.
 
 ## Run it locally
 
+One command (installs deps, builds sample data if missing, launches the app):
+
+```bash
+./run.sh                 # add FRESH=1 to regenerate the sample data first
+```
+
+Or step by step:
+
 ```bash
 pip install -r requirements.txt
 python data/generate_data.py      # builds the synthetic sample dataset
 streamlit run src/app.py          # opens the multi-page CRM
 ```
 
-Navigate between pages using the Streamlit sidebar.
+Streamlit prints a local URL (default http://localhost:8501). Navigate between
+pages using the sidebar.
+
+### Tests
+
+```bash
+python tests/test_app.py          # renders every page + checks core analytics
+```
 
 ### AI follow-up emails
 
