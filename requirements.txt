@@ -2,3 +2,6 @@ streamlit>=1.40
 pandas>=2.0
 numpy>=1.26
 plotly>=5.24
+# Optional: enables live Claude-written follow-up emails (set ANTHROPIC_API_KEY).
+# The app falls back to the built-in template engine if this is not installed.
+# anthropic>=0.40
